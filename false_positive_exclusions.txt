@@ -14,6 +14,7 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Memrise
 Minecraft
 ObservableHQ
 Odysee
@@ -27,7 +28,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -41,4 +41,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
