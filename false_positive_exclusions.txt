@@ -11,12 +11,12 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+GitHub
 Hashnode
 Hubski
 Instapaper
 Kongregate
 Linktree
-Mamot
 Memrise
 ObservableHQ
 Odysee
@@ -44,5 +44,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
