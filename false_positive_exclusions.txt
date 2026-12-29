@@ -4,9 +4,10 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Blogger
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 DeviantArt
 Discord.bio
@@ -36,7 +37,6 @@ Velomania
 Vero
 Wikipedia
 YandexMusic
-authorSTREAM
 dailykos
 fixya
 hunting
