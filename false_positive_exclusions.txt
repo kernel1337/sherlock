@@ -11,6 +11,7 @@ Codolio
 DMOJ
 DeviantArt
 Discord.bio
+Fosstodon
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -19,11 +20,9 @@ Instapaper
 Kongregate
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -47,4 +46,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
