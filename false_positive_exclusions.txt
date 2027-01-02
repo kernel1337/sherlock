@@ -1,17 +1,15 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 DMOJ
 DeviantArt
 Discord.bio
-Fosstodon
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -48,4 +46,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
